@@ -2,6 +2,7 @@ package personnages;
 
 public class Samourai extends Humain{
 	private String seigneur;
+	private int niveauTraitrise = 0;
 	
 	public Samourai(String seigneur, String nom, String boisson, int argent) {
 		super(nom, boisson, argent);
