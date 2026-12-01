@@ -45,4 +45,10 @@ public class Yakuza extends Humain{
 				+ " du clan " + clan + " ?\nJe l\'ai dépouillé de ses " + gain 
 				+ " sous !"));
 	}
+	
+	@Override
+	public void direBonjour() {
+	    super.direBonjour();
+	    System.out.println(parler("Mon clan est celui de " + clan + "."));
+	}
 }
